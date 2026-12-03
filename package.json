@@ -1,0 +1,13 @@
+{
+  "name": "assignment8-sticky-notes",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": { "start": "node index.js", "dev": "node --watch index.js" },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "crypto-js": "^4.2.0",
+    "express": "^4.19.2",
+    "mongoose": "^8.5.0"
+  }
+}
